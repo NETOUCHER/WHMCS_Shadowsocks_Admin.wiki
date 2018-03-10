@@ -5,6 +5,6 @@
 
 # Installation steps
 ### Upload the files
-Upload all files of this module to {yourwhmcsrootdirectory}/modules/servers/SSAdmin/
+Put all files of this module(SSAdmin.php and the directory /lib/) under {yourwhmcsrootdirectory}/modules/servers/SSAdmin/
 ### Activate the module
 Before you could use the module, make necessary changes below:
